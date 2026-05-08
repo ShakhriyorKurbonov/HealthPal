@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/introPager"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@id/nextBtn"
+        android:orientation="horizontal"
+        android:layout_height="0dp"/>
+
+
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="O'tkazib yubor"
+        android:textColor="#6B7280"
+        android:textSize="14sp"
+        android:id="@+id/skipBtn"
+        android:layout_marginBottom="60dp"
+        android:layout_height="wrap_content"/>
+
+
+    <com.tbuonomo.viewpagerdotsindicator.DotsIndicator
+        android:id="@+id/indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:dotsColor="#9B9B9B"
+        app:dotsCornerRadius="15dp"
+        app:dotsSize="16dp"
+        app:dotsSpacing="6dp"
+        app:dotsWidthFactor="3"
+        app:selectedDotColor="#26232F"
+        app:layout_constraintBottom_toTopOf="@id/skipBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="14.5dp"
+        app:progressMode="true"
+        tools:ignore="MissingConstraints" />
+    
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        app:cornerRadius="63dp"
+        android:background="@drawable/next_btn_bg"
+        app:backgroundTint="@null"
+        android:text="Keyingi"
+        android:id="@+id/nextBtn"
+        android:layout_marginHorizontal="39.5dp"
+        app:layout_constraintBottom_toTopOf="@id/indicator"
+        android:layout_marginBottom="28.5dp"
+        />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:andoid="http://schemas.android.com/tools">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:src="@drawable/logo"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginTop="90dp"
+                android:id="@+id/logoImg"
+                app:layout_constraintBottom_toTopOf="@id/welcomeTv"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Salom, Xush kelibsiz!"
+                android:textColor="#1C2A3A"
+                android:textSize="20sp"
+                android:id="@+id/welcomeTv"
+                app:layout_constraintTop_toBottomOf="@id/logoImg"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="32dp"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Hope you’re doing fine."
+                android:textSize="14sp"
+                android:textColor="#6B7280"
+                app:layout_constraintBottom_toTopOf="@id/emailContainer"
+                app:layout_constraintTop_toBottomOf="@id/welcomeTv"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="8dp"
+                android:id="@+id/txt2"
+                android:layout_height="wrap_content"/>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:id="@+id/emailContainer"
+                android:layout_marginTop="32dp"
+                app:boxStrokeColor="#D1D5DB"
+                app:boxCornerRadiusBottomEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:cursorColor="#D1D5DB"
+                android:textColorHint="#9CA3AF"
+                app:boxCornerRadiusTopStart="12dp"
+                android:layout_marginHorizontal="24dp"
+                app:layout_constraintTop_toBottomOf="@id/txt2"
+                android:layout_height="wrap_content">
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:drawableStart="@drawable/sms"
+                    android:drawablePadding="8dp"
+                    android:paddingEnd="16dp"
+                    android:id="@+id/email"
+                    android:inputType="textEmailAddress"
+                    android:hint="Emailingiz"
+                    android:textColorHint="#9CA3AF"
+                    android:layout_height="match_parent"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:id="@+id/passwordContainer"
+                android:layout_marginTop="20dp"
+                app:boxStrokeColor="#D1D5DB"
+                app:cursorColor="#D1D5DB"
+                app:layout_constraintBottom_toTopOf="@id/signInBtn"
+                app:boxCornerRadiusBottomEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusTopStart="12dp"
+                android:layout_marginHorizontal="24dp"
+                app:layout_constraintTop_toBottomOf="@id/emailContainer"
+                android:layout_height="wrap_content">
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:drawableStart="@drawable/lock"
+                    android:drawablePadding="8dp"
+                    android:paddingEnd="16dp"
+                    android:id="@+id/password"
+                    android:inputType="textPassword"
+                    android:hint="Parolingiz"
+                    android:textColorHint="#9CA3AF"
+                    android:layout_height="match_parent"/>
+
+
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_marginTop="23dp"
+                android:layout_width="match_parent"
+                app:layout_constraintTop_toBottomOf="@id/passwordContainer"
+                android:background="@drawable/next_btn_bg"
+                android:layout_marginHorizontal="24dp"
+                android:text="Kirish"
+                app:backgroundTint="@null"
+                android:textSize="16dp"
+                android:id="@+id/signInBtn"
+                android:layout_height="48dp"/>
+
+            <ProgressBar
+                android:layout_width="38dp"
+                app:layout_constraintTop_toTopOf="@id/signInBtn"
+                app:layout_constraintBottom_toBottomOf="@id/signInBtn"
+                app:layout_constraintStart_toStartOf="@id/signInBtn"
+                android:visibility="gone"
+                android:id="@+id/progress"
+                app:layout_constraintEnd_toEndOf="@id/signInBtn"
+                android:indeterminateTint="@color/white"
+                android:layout_height="38dp"/>
+
+
+            <com.google.android.material.divider.MaterialDivider
+                android:layout_width="0dp"
+                app:dividerColor="#979797"
+                android:id="@+id/divider1"
+                app:layout_constraintEnd_toStartOf="@id/orTxt"
+                android:layout_marginEnd="24dp"
+                android:layout_marginStart="24dp"
+                app:layout_constraintBottom_toBottomOf="@id/orTxt"
+                app:layout_constraintTop_toTopOf="@id/orTxt"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_height="1dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/signInBtn"
+                android:layout_marginTop="23dp"
+                android:text="Yoki"
+                android:textSize="16sp"
+                android:id="@+id/orTxt"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:textColor="#6B7280"
+                android:layout_height="wrap_content"/>
+
+
+            <com.google.android.material.divider.MaterialDivider
+                android:layout_width="0dp"
+                app:dividerColor="#979797"
+                android:id="@+id/divider2"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginEnd="24dp"
+                android:layout_marginStart="24dp"
+                app:layout_constraintBottom_toBottomOf="@id/orTxt"
+                app:layout_constraintTop_toTopOf="@id/orTxt"
+                app:layout_constraintStart_toEndOf="@id/orTxt"
+                android:layout_height="1dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_marginHorizontal="24dp"
+                app:layout_constraintTop_toBottomOf="@id/orTxt"
+                android:layout_marginTop="23dp"
+                android:id="@+id/googleBtn"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal"
+                android:background="@drawable/btn_stroke_rec"
+                android:layout_height="41dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_gravity="center"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/ic_google"
+                    android:layout_height="20dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="Google orqali kirish"
+                    android:layout_gravity="center"
+                    android:textSize="14sp"
+                    android:layout_marginStart="4dp"
+                    android:textColor="#1C2A3A"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_marginHorizontal="24dp"
+                app:layout_constraintTop_toBottomOf="@id/googleBtn"
+                android:layout_marginTop="16dp"
+                android:id="@+id/fakebookBtn"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal"
+                android:background="@drawable/btn_stroke_rec"
+                android:layout_height="41dp">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/ic_facebook" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="Google orqali kirish"
+                    android:layout_gravity="center"
+                    android:textSize="14sp"
+                    android:layout_marginStart="4dp"
+                    android:textColor="#1C2A3A"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Parolni unutdingizmi?"
+                android:textColor="#1C64F2"
+                android:textSize="14sp"
+                android:id="@+id/forgotPassword"
+                android:layout_marginTop="23dp"
+                app:layout_constraintTop_toBottomOf="@id/fakebookBtn"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/txt3"
+                android:textSize="14sp"
+                android:textColor="#6B7280"
+                android:text="Hisobingiz yo'qmi?"
+                android:layout_marginTop="23dp"
+                android:layout_marginBottom="130dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/signUpTxt"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintTop_toBottomOf="@id/forgotPassword"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:id="@+id/signUpTxt"
+                android:textSize="14sp"
+                android:textColor="#1C64F2"
+                android:layout_marginStart="4dp"
+                app:layout_constraintTop_toTopOf="@id/txt3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/txt3"
+                android:text="Ro'yxatdan o'tish"
+                android:layout_height="wrap_content"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

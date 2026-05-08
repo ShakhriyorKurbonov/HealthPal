@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HealthPal</string>
+    <string name="onboarding_title_1">Shifokorlar bilan online uchrashuv</string>
+    <string name="onboarding_description_1">Qulay va keng qamrovli tibbiy konsultatsiyalar uchun ixtisoslashgan shifokorlar bilan onlayn bog\'laning.</string>
+    <string name="onboarding_title_2">Mutaxassislar bilan bog\'laning</string>
+    <string name="onboarding_description_2">Qulay va keng qamrovli tibbiy konsultatsiyalar uchun ixtisoslashgan shifokorlar bilan onlayn bog\'laning.</string>
+    <string name="onboarding_title_3">Minglab onlayn mutaxassislar</string>
+    <string name="onboarding_description_3">Sog\'liqni saqlash ehtiyojlaringizga moslashtirilgan keng ko\'lamli tajribalarni taklif qiluvchi onlayn tibbiyot mutaxassislarining keng doirasini o\'rganing.</string>
+</resources>

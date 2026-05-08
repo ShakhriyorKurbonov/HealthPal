@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <TextView
+        android:layout_width="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/retryBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="Error"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:textSize="24sp"
+        app:layout_constraintVertical_chainStyle="packed"
+        android:textColor="@android:color/holo_red_light"
+        android:id="@+id/errorTxt"
+        android:layout_height="wrap_content"/>
+
+<TextView
+    android:layout_width="wrap_content"
+    android:textSize="32sp"
+    android:text="Retry"
+    android:id="@+id/retryBtn"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintTop_toBottomOf="@id/errorTxt"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="16dp"
+    android:textAllCaps="true"
+    android:textColor="#4B5563"
+    android:textStyle="bold"
+    android:layout_height="wrap_content"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
